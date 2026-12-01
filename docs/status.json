@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30T08:38:37.568387+00:00",
+  "updated": "2026-12-01T02:29:45.576008+00:00",
   "fixtures": 129,
-  "basketball_streams": 7,
+  "basketball_streams": 6,
   "matched": 6,
-  "events": 24,
+  "events": 22,
   "source_league": "https://www.estlatbl.com/en/game-center",
   "source_delfi": "https://portal-feeds.api.delfi.ee/portal-feeds-proxy/v1/stream-schedule?channel=tv.delfi.ee"
 }

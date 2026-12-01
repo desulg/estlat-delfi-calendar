@@ -262,29 +262,5 @@
     "sequence": 1,
     "updated": "2026-11-01T17:57:44.141485+00:00",
     "fingerprint": "dd2f07e73f62132644f722cff816aba134a20bb60f1241977514ba89c1156f14"
-  },
-  "2027212103": {
-    "gid": "2027212103",
-    "home": "Keila KK",
-    "away": "TalTech/ALEXELA",
-    "start": "2026-10-31T16:00:00+00:00",
-    "arena": "Keila Tervisekeskus",
-    "url": "https://sport.delfi.ee/artikkel/120621516/tana-delfi-tv-s-keila-kk-jahib-kodusaalis-taltechalexela-skalpi#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-10-31T12:43:59.412521+00:00",
-    "fingerprint": "c47005d1a13e683797359ff156cd599484fdd4b96b4cd485ec6c3816daaa6b80"
-  },
-  "2027212117": {
-    "gid": "2027212117",
-    "home": "Bigbank/Kalev",
-    "away": "Rīgas Zeļļi",
-    "start": "2026-10-31T16:00:00+00:00",
-    "arena": "Nord Spordihoone",
-    "url": "https://sport.delfi.ee/artikkel/120621515/tana-delfi-tv-s-bigbankkalev-kohtub-ponevusmangus-riia-zelliga#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-10-31T12:43:59.412521+00:00",
-    "fingerprint": "9c0b96b912e63edc64acaba712745a7442d6c307b2d5ea052221bb3581c1f562"
   }
 }
