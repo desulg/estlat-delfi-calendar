@@ -7,28 +7,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Tallinn
 BEGIN:VEVENT
-SUMMARY:BC Pärnu – Valmiera Glass VIA · Delfi TV
-DTSTART:20261101T120000Z
-DTEND:20261101T140000Z
-DTSTAMP:20261101T175744Z
-UID:estlat-2027212046@estlat-delfi-calendar
-SEQUENCE:1
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
- tikkel/120621630/tana-delfi-tv-s-bc-parnu-voorustab-parastlounal-valitseva
- t-meistrit#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/en/game-cen
- ter?gid=2027212046\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261101T175744Z
-LOCATION:Pärnu Spordihall
-STATUS:CONFIRMED
-URL:https://sport.delfi.ee/artikkel/120621630/tana-delfi-tv-s-bc-parnu-voo
- rustab-parastlounal-valitsevat-meistrit#dalblokk-ulekanded
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BK Liepaja – Keila Basket · Delfi TV
 DTSTART:20261104T170000Z
 DTEND:20261104T190000Z
