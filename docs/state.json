@@ -1,28 +1,4 @@
 {
-  "2027212020": {
-    "gid": "2027212020",
-    "home": "Tartu Ülikool Maks & Moorits",
-    "away": "Keila Basket",
-    "start": "2026-12-02T17:00:00+00:00",
-    "arena": "Tartu, TÜ sph (Kullami peaväljak)",
-    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "updated": "2026-11-21T19:25:07.483483+00:00",
-    "fingerprint": "8c41658467e03e5965173548113c98be9f60e042d1158b3b67bfa8eec52ee226"
-  },
-  "2027212105": {
-    "gid": "2027212105",
-    "home": "Keila KK",
-    "away": "Bigbank/Kalev",
-    "start": "2026-12-02T17:30:00+00:00",
-    "arena": "Keila Tervisekeskus",
-    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "updated": "2026-11-21T19:25:07.483483+00:00",
-    "fingerprint": "66c0533903d11daf0e5fc8500b497b9d0d617b4c7cdb8e93e577b86959029a60"
-  },
   "2027212118": {
     "gid": "2027212118",
     "home": "Bigbank/Kalev",
@@ -70,6 +46,30 @@
     "sequence": 0,
     "updated": "2026-11-23T23:59:56.197188+00:00",
     "fingerprint": "7986be42017c07d88374c9c4f1221c41d52b3ae880c76b5b52d452fff16577c5"
+  },
+  "2027212020": {
+    "gid": "2027212020",
+    "home": "Tartu Ülikool Maks & Moorits",
+    "away": "Keila Basket",
+    "start": "2026-12-02T17:00:00+00:00",
+    "arena": "Tartu, TÜ sph (Kullami peaväljak)",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-11-21T19:25:07.483483+00:00",
+    "fingerprint": "8c41658467e03e5965173548113c98be9f60e042d1158b3b67bfa8eec52ee226"
+  },
+  "2027212105": {
+    "gid": "2027212105",
+    "home": "Keila KK",
+    "away": "Bigbank/Kalev",
+    "start": "2026-12-02T17:30:00+00:00",
+    "arena": "Keila Tervisekeskus",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-11-21T19:25:07.483483+00:00",
+    "fingerprint": "66c0533903d11daf0e5fc8500b497b9d0d617b4c7cdb8e93e577b86959029a60"
   },
   "2027212062": {
     "gid": "2027212062",
