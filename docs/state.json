@@ -1,16 +1,4 @@
 {
-  "2027212118": {
-    "gid": "2027212118",
-    "home": "Bigbank/Kalev",
-    "away": "BK Liepaja",
-    "start": "2026-12-05T16:00:00+00:00",
-    "arena": "Nord Spordihoone",
-    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "updated": "2026-11-23T23:59:56.197188+00:00",
-    "fingerprint": "2cbeceffe49794e54dcaa2a756775838da04cc0c26a95ee63f8b9241afd6ae8b"
-  },
   "2027212063": {
     "gid": "2027212063",
     "home": "Viimsi",
@@ -46,6 +34,18 @@
     "sequence": 0,
     "updated": "2026-11-23T23:59:56.197188+00:00",
     "fingerprint": "7986be42017c07d88374c9c4f1221c41d52b3ae880c76b5b52d452fff16577c5"
+  },
+  "2027212118": {
+    "gid": "2027212118",
+    "home": "Bigbank/Kalev",
+    "away": "BK Liepaja",
+    "start": "2026-12-05T16:00:00+00:00",
+    "arena": "Nord Spordihoone",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CANCELLED",
+    "sequence": 1,
+    "updated": "2026-12-04T08:00:31.399358+00:00",
+    "fingerprint": "2d40864f467dee473be2f5286be5710f1a7552a30b004323ac5684af94e3728d"
   },
   "2027212020": {
     "gid": "2027212020",

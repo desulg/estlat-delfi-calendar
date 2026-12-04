@@ -388,21 +388,16 @@ BEGIN:VEVENT
 SUMMARY:Bigbank/Kalev – BK Liepaja · Delfi TV
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
-DTSTAMP:20261123T235956Z
+DTSTAMP:20261204T080031Z
 UID:estlat-2027212118@estlat-delfi-calendar
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
  ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
  2118\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261123T235956Z
+LAST-MODIFIED:20261204T080031Z
 LOCATION:Nord Spordihoone
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://tv.delfi.ee/leht/ulekanded-kava/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Viimsi – Tartu Ülikool Maks & Moorits · Delfi TV
