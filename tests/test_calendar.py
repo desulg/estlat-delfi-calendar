@@ -51,6 +51,18 @@ class CalendarTests(unittest.TestCase):
         self.assertTrue(any(r['status'] == 'CANCELLED' for r in new.values()))
         self.assertEqual(set(state), set(new))
 
+    def test_tournament_coverage_does_not_block_fixture_updates(self):
+        data = json.loads((FIXTURES / 'delfi.json').read_text())
+        tournament = copy.deepcopy(next(s for s in data['attributes']['data']['streams']
+                                       if s.get('label') == 'Korvpall'
+                                       and s.get('publishedChannels', {}).get('tv')
+                                       and not s.get('hidden')))
+        tournament['title'] = 'U14 vanuseklassi finaalid'
+        data['attributes']['data']['streams'].append(tournament)
+        streams = parse_streams(data)
+        self.assertEqual(streams, self.streams)
+        self.assertEqual(select_games(self.games, streams), self.selected)
+
     def test_source_failures(self):
         with self.assertRaises(ValueError):
             parse_league('<html>maintenance</html>')

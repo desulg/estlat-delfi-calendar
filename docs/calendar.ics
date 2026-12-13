@@ -7,164 +7,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Tallinn
 BEGIN:VEVENT
-SUMMARY:BK Liepaja – Keila Basket · Delfi TV
-DTSTART:20261104T170000Z
-DTEND:20261104T190000Z
-DTSTAMP:20261104T195143Z
-UID:estlat-2027212187@estlat-delfi-calendar
-SEQUENCE:1
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
- tikkel/120622306/tana-delfi-tv-s-kas-keila-basket-suudab-liepajas-voiduarv
- e-avada#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/en/game-center
- ?gid=2027212187\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261104T195143Z
-LOCATION:Liepajas Olimpiskais centrs
-STATUS:CONFIRMED
-URL:https://sport.delfi.ee/artikkel/120622306/tana-delfi-tv-s-kas-keila-ba
- sket-suudab-liepajas-voiduarve-avada#dalblokk-ulekanded
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rigas Ekselences Juniori – Keila KK · Delfi TV
-DTSTART:20261105T170000Z
-DTEND:20261105T190000Z
-DTSTAMP:20261105T065813Z
-UID:estlat-2027212144@estlat-delfi-calendar
-SEQUENCE:1
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
- tikkel/120622556/tana-delfi-tv-s-keila-kk-soidab-rivaliteedinadala-raames-
- riiga#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/en/game-center?g
- id=2027212144\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261105T065813Z
-LOCATION:Komandas Sporta Spelu Halle
-STATUS:CONFIRMED
-URL:https://sport.delfi.ee/artikkel/120622556/tana-delfi-tv-s-keila-kk-soi
- dab-rivaliteedinadala-raames-riiga#dalblokk-ulekanded
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BK Ogre – Bigbank/Kalev · Delfi TV
-DTSTART:20261107T140000Z
-DTEND:20261107T160000Z
-DTSTAMP:20261107T131429Z
-UID:estlat-2027212089@estlat-delfi-calendar
-SEQUENCE:1
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
- tikkel/120623066/tana-delfi-tv-s-bigbankkalev-jahib-voorsil-voitu-bk-ogre-
- ule#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/en/game-center?gid
- =2027212089\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261107T131429Z
-LOCATION:Sporta arena Ogre
-STATUS:CONFIRMED
-URL:https://sport.delfi.ee/artikkel/120623066/tana-delfi-tv-s-bigbankkalev
- -jahib-voorsil-voitu-bk-ogre-ule#dalblokk-ulekanded
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BC Pärnu – BK Ventspils · Delfi TV
-DTSTART:20261107T150000Z
-DTEND:20261107T170000Z
-DTSTAMP:20261107T131429Z
-UID:estlat-2027212047@estlat-delfi-calendar
-SEQUENCE:1
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
- tikkel/120623067/tana-delfi-tv-s-kas-parnu-pikendab-kodus-ventspilsi-vastu
- -voiduseeriat#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/en/game-
- center?gid=2027212047\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261107T131429Z
-LOCATION:Pärnu Spordihall
-STATUS:CONFIRMED
-URL:https://sport.delfi.ee/artikkel/120623067/tana-delfi-tv-s-kas-parnu-pi
- kendab-kodus-ventspilsi-vastu-voiduseeriat#dalblokk-ulekanded
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tartu Ülikool Maks & Moorits – Valmiera Glass VIA · Delfi TV
-DTSTART:20261107T160000Z
-DTEND:20261107T180000Z
-DTSTAMP:20261107T131429Z
-UID:estlat-2027212018@estlat-delfi-calendar
-SEQUENCE:1
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
- tikkel/120623069/tana-delfi-tv-s-finaali-kordusetendus-tartu-ulikool-votab
- -kodus-vastu-tiitlikaitsja-valmiera#dalblokk-ulekanded\nLiiga: https://www
- .estlatbl.com/en/game-center?gid=2027212018\nLõppaeg on hinnanguline (2 t
- undi).
-LAST-MODIFIED:20261107T131429Z
-LOCATION:Tartu\, TÜ sph (Kullami peaväljak)
-STATUS:CONFIRMED
-URL:https://sport.delfi.ee/artikkel/120623069/tana-delfi-tv-s-finaali-kord
- usetendus-tartu-ulikool-votab-kodus-vastu-tiitlikaitsja-valmiera#dalblokk-
- ulekanded
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rīgas Zeļļi – TalTech/ALEXELA · Delfi TV
-DTSTART:20261107T170000Z
-DTEND:20261107T190000Z
-DTSTAMP:20261107T131429Z
-UID:estlat-2027212701@estlat-delfi-calendar
-SEQUENCE:1
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
- tikkel/120623072/tana-delfi-tv-s-kuidas-laheb-taltechalexelal-voorsil-liid
- ri-riia-zelli-vastu#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/en
- /game-center?gid=2027212701\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261107T131429Z
-LOCATION:Komandas Sporta Spelu Halle
-STATUS:CONFIRMED
-URL:https://sport.delfi.ee/artikkel/120623072/tana-delfi-tv-s-kuidas-laheb
- -taltechalexelal-voorsil-liidri-riia-zelli-vastu#dalblokk-ulekanded
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Viimsi – VEF Rīga · Delfi TV
-DTSTART:20261108T150000Z
-DTEND:20261108T170000Z
-DTSTAMP:20261108T133843Z
-UID:estlat-2027212061@estlat-delfi-calendar
-SEQUENCE:1
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
- tikkel/120623165/tana-delfi-tv-s-viimsi-proovib-hammustada-suurt-tukki-kod
- uvaljakul-tuleb-vastu-riia-vef#dalblokk-ulekanded\nLiiga: https://www.estl
- atbl.com/en/game-center?gid=2027212061\nLõppaeg on hinnanguline (2 tundi)
- .
-LAST-MODIFIED:20261108T133843Z
-LOCATION:Forus Spordikeskus Viimsi
-STATUS:CONFIRMED
-URL:https://sport.delfi.ee/artikkel/120623165/tana-delfi-tv-s-viimsi-proov
- ib-hammustada-suurt-tukki-koduvaljakul-tuleb-vastu-riia-vef#dalblokk-uleka
- nded
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:EstLat mäng algab 15 minuti pärast
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bigbank/Kalev – Latvijas Universitāte · Delfi TV
 DTSTART:20261114T160000Z
 DTEND:20261114T180000Z
@@ -453,6 +295,72 @@ LAST-MODIFIED:20261123T235956Z
 LOCATION:Tallinn\, TalTech Spordihoone
 STATUS:CONFIRMED
 URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BC Pärnu – BK Ogre · Delfi TV
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+DTSTAMP:20261213T132442Z
+UID:estlat-2027212049@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
+ tikkel/120631387/tana-delfi-tv-s-bc-parnu-jahib-ogre-vastu-voidulisa#dalbl
+ okk-ulekanded\nLiiga: https://www.estlatbl.com/en/game-center?gid=20272120
+ 49\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261213T132442Z
+LOCATION:Pärnu Spordihall
+STATUS:CONFIRMED
+URL:https://sport.delfi.ee/artikkel/120631387/tana-delfi-tv-s-bc-parnu-jah
+ ib-ogre-vastu-voidulisa#dalblokk-ulekanded
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Viimsi – Keila KK · Delfi TV
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+DTSTAMP:20261213T132442Z
+UID:estlat-2027212064@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
+ tikkel/120631395/tana-delfi-tv-s-keila-kk-loodab-viimsi-vastu-play-off-i-k
+ ohta-kindlustada#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/en/ga
+ me-center?gid=2027212064\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261213T132442Z
+LOCATION:Forus Spordikeskus Viimsi
+STATUS:CONFIRMED
+URL:https://sport.delfi.ee/artikkel/120631395/tana-delfi-tv-s-keila-kk-loo
+ dab-viimsi-vastu-play-off-i-kohta-kindlustada#dalblokk-ulekanded
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Keila Basket – VEF Rīga · Delfi TV
+DTSTART:20261213T153000Z
+DTEND:20261213T173000Z
+DTSTAMP:20261213T132442Z
+UID:estlat-2027212035@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
+ tikkel/120631408/tana-delfi-tv-s-keila-basket-voorustab-taaveti-ja-koljati
+ -lahingus-riia-vef-i#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/e
+ n/game-center?gid=2027212035\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261213T132442Z
+LOCATION:Keila Tervisekeskus
+STATUS:CONFIRMED
+URL:https://sport.delfi.ee/artikkel/120631408/tana-delfi-tv-s-keila-basket
+ -voorustab-taaveti-ja-koljati-lahingus-riia-vef-i#dalblokk-ulekanded
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:EstLat mäng algab 15 minuti pärast

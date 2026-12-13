@@ -71,7 +71,8 @@ def parse_streams(data):
             continue
         parts = re.split(r'\s+[-–—]\s+', stream['title'])
         if len(parts) != 2:
-            raise ValueError(f'Unrecognized basketball title: {stream["title"]}')
+            # Tournament coverage (e.g. youth finals) is not a two-team fixture.
+            continue
         start = datetime.fromisoformat(stream['date']['start'].replace('Z', '+00:00'))
         if start.tzinfo is None:
             raise ValueError('Delfi returned a time without timezone')

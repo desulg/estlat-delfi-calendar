@@ -1,4 +1,40 @@
 {
+  "2027212049": {
+    "gid": "2027212049",
+    "home": "BC Pärnu",
+    "away": "BK Ogre",
+    "start": "2026-12-13T15:00:00+00:00",
+    "arena": "Pärnu Spordihall",
+    "url": "https://sport.delfi.ee/artikkel/120631387/tana-delfi-tv-s-bc-parnu-jahib-ogre-vastu-voidulisa#dalblokk-ulekanded",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-12-13T13:24:42.576845+00:00",
+    "fingerprint": "445f1e4c82530d3a612c9a265f7bab97e1f18c3d8b788e6dd739808fc7d2109a"
+  },
+  "2027212064": {
+    "gid": "2027212064",
+    "home": "Viimsi",
+    "away": "Keila KK",
+    "start": "2026-12-13T15:00:00+00:00",
+    "arena": "Forus Spordikeskus Viimsi",
+    "url": "https://sport.delfi.ee/artikkel/120631395/tana-delfi-tv-s-keila-kk-loodab-viimsi-vastu-play-off-i-kohta-kindlustada#dalblokk-ulekanded",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-12-13T13:24:42.576845+00:00",
+    "fingerprint": "68bce0b7631d13a1b06c2c6559197b711211607cb5207678b941cb142d50534f"
+  },
+  "2027212035": {
+    "gid": "2027212035",
+    "home": "Keila Basket",
+    "away": "VEF Rīga",
+    "start": "2026-12-13T15:30:00+00:00",
+    "arena": "Keila Tervisekeskus",
+    "url": "https://sport.delfi.ee/artikkel/120631408/tana-delfi-tv-s-keila-basket-voorustab-taaveti-ja-koljati-lahingus-riia-vef-i#dalblokk-ulekanded",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-12-13T13:24:42.576845+00:00",
+    "fingerprint": "fadf036b6d42be1ffc491719826abe65f6cdaefa1006edc8087146ccf46dae98"
+  },
   "2027212063": {
     "gid": "2027212063",
     "home": "Viimsi",
@@ -166,89 +202,5 @@
     "sequence": 1,
     "updated": "2026-11-14T18:14:07.830472+00:00",
     "fingerprint": "4a22d017bfd122ff5523f1915c6f54840fa860c149384807988e72d580028661"
-  },
-  "2027212061": {
-    "gid": "2027212061",
-    "home": "Viimsi",
-    "away": "VEF Rīga",
-    "start": "2026-11-08T15:00:00+00:00",
-    "arena": "Forus Spordikeskus Viimsi",
-    "url": "https://sport.delfi.ee/artikkel/120623165/tana-delfi-tv-s-viimsi-proovib-hammustada-suurt-tukki-koduvaljakul-tuleb-vastu-riia-vef#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-08T13:38:43.109924+00:00",
-    "fingerprint": "1501f003f7be2b7a2b48989f4c4f0c9e2b7f15ac4163245359ac087533f2f5be"
-  },
-  "2027212089": {
-    "gid": "2027212089",
-    "home": "BK Ogre",
-    "away": "Bigbank/Kalev",
-    "start": "2026-11-07T14:00:00+00:00",
-    "arena": "Sporta arena Ogre",
-    "url": "https://sport.delfi.ee/artikkel/120623066/tana-delfi-tv-s-bigbankkalev-jahib-voorsil-voitu-bk-ogre-ule#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-07T13:14:29.474868+00:00",
-    "fingerprint": "e1e49df01043df7a6ac08a4ef724f2e99305238caea96f0891b343ded7052483"
-  },
-  "2027212047": {
-    "gid": "2027212047",
-    "home": "BC Pärnu",
-    "away": "BK Ventspils",
-    "start": "2026-11-07T15:00:00+00:00",
-    "arena": "Pärnu Spordihall",
-    "url": "https://sport.delfi.ee/artikkel/120623067/tana-delfi-tv-s-kas-parnu-pikendab-kodus-ventspilsi-vastu-voiduseeriat#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-07T13:14:29.474868+00:00",
-    "fingerprint": "8cf0e3fbb8bba5d111adc0dd8426b67cb8459ff24d83752cd9ad3b14406452d4"
-  },
-  "2027212018": {
-    "gid": "2027212018",
-    "home": "Tartu Ülikool Maks & Moorits",
-    "away": "Valmiera Glass VIA",
-    "start": "2026-11-07T16:00:00+00:00",
-    "arena": "Tartu, TÜ sph (Kullami peaväljak)",
-    "url": "https://sport.delfi.ee/artikkel/120623069/tana-delfi-tv-s-finaali-kordusetendus-tartu-ulikool-votab-kodus-vastu-tiitlikaitsja-valmiera#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-07T13:14:29.474868+00:00",
-    "fingerprint": "685ecbaa95db24d994a36925e69a7a028e0b02f2db982bba51778475a3e68653"
-  },
-  "2027212701": {
-    "gid": "2027212701",
-    "home": "Rīgas Zeļļi",
-    "away": "TalTech/ALEXELA",
-    "start": "2026-11-07T17:00:00+00:00",
-    "arena": "Komandas Sporta Spelu Halle",
-    "url": "https://sport.delfi.ee/artikkel/120623072/tana-delfi-tv-s-kuidas-laheb-taltechalexelal-voorsil-liidri-riia-zelli-vastu#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-07T13:14:29.474868+00:00",
-    "fingerprint": "af9038b89bc48035307e19e911bdfef6a5818096d917ebca247d8aaef67c961e"
-  },
-  "2027212144": {
-    "gid": "2027212144",
-    "home": "Rigas Ekselences Juniori",
-    "away": "Keila KK",
-    "start": "2026-11-05T17:00:00+00:00",
-    "arena": "Komandas Sporta Spelu Halle",
-    "url": "https://sport.delfi.ee/artikkel/120622556/tana-delfi-tv-s-keila-kk-soidab-rivaliteedinadala-raames-riiga#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-05T06:58:13.017479+00:00",
-    "fingerprint": "029fbae515140cd909e61b6873d3af93e83750f96764d6fd31eef81f8deb5fd6"
-  },
-  "2027212187": {
-    "gid": "2027212187",
-    "home": "BK Liepaja",
-    "away": "Keila Basket",
-    "start": "2026-11-04T17:00:00+00:00",
-    "arena": "Liepajas Olimpiskais centrs",
-    "url": "https://sport.delfi.ee/artikkel/120622306/tana-delfi-tv-s-kas-keila-basket-suudab-liepajas-voiduarve-avada#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-04T19:51:43.609221+00:00",
-    "fingerprint": "7f308a3e48b86159eb52a96df80afd6ba8d16ac5337c13cfdd4b128641d14708"
   }
 }
