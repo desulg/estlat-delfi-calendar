@@ -367,4 +367,124 @@ DESCRIPTION:EstLat mäng algab 15 minuti pärast
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TalTech/ALEXELA – Bigbank/Kalev · Delfi TV
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+DTSTAMP:20261214T142604Z
+UID:estlat-2027212008@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2008\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261214T142604Z
+LOCATION:Tallinn\, TalTech Spordihoone
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Keila KK – VEF Rīga · Delfi TV
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+DTSTAMP:20261214T142604Z
+UID:estlat-2027212107@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2107\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261214T142604Z
+LOCATION:Keila Tervisekeskus
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tartu Ülikool Maks & Moorits – BK Liepaja · Delfi TV
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+DTSTAMP:20261214T142604Z
+UID:estlat-2027212022@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2022\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261214T142604Z
+LOCATION:Tartu\, TÜ sph (Kullami peaväljak)
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Keila Basket – Viimsi · Delfi TV
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+DTSTAMP:20261214T142604Z
+UID:estlat-2027212036@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2036\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261214T142604Z
+LOCATION:Keila Tervisekeskus
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BC Pärnu – Bigbank/Kalev · Delfi TV
+DTSTART:20261227T150000Z
+DTEND:20261227T170000Z
+DTSTAMP:20261214T142604Z
+UID:estlat-2027212051@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2051\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261214T142604Z
+LOCATION:Pärnu Spordihall
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bigbank/Kalev – VEF Rīga · Delfi TV
+DTSTART:20261230T170000Z
+DTEND:20261230T190000Z
+DTSTAMP:20261214T142604Z
+UID:estlat-2027212120@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2120\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261214T142604Z
+LOCATION:*koht täpsustamisel
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
