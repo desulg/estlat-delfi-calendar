@@ -262,17 +262,5 @@
     "sequence": 1,
     "updated": "2026-11-15T18:56:54.127089+00:00",
     "fingerprint": "d311fe65140d269cb48c184b134cf6cb4eef73619d84e0b52e67b64d4edddf27"
-  },
-  "2027212125": {
-    "gid": "2027212125",
-    "home": "Bigbank/Kalev",
-    "away": "Latvijas Universitāte",
-    "start": "2026-11-14T16:00:00+00:00",
-    "arena": "Nord Spordihoone",
-    "url": "https://sport.delfi.ee/artikkel/120624733/tana-delfi-tv-s-bigbankkalev-jahib-lati-ulikooli-vastu-kohustuslikku-voitu#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-14T18:14:07.830472+00:00",
-    "fingerprint": "4a22d017bfd122ff5523f1915c6f54840fa860c149384807988e72d580028661"
   }
 }
