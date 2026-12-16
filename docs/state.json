@@ -64,12 +64,12 @@
     "home": "Bigbank/Kalev",
     "away": "VEF Rīga",
     "start": "2026-12-30T17:00:00+00:00",
-    "arena": "*koht täpsustamisel",
+    "arena": "Tallinn, Unibet Arena",
     "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "updated": "2026-12-14T14:26:04.319536+00:00",
-    "fingerprint": "1790ee8c7bef66be925a95e7e72ac31d1a2385bc6a5aa80c45edc2039fb2840a"
+    "sequence": 1,
+    "updated": "2026-12-16T21:11:59.527022+00:00",
+    "fingerprint": "a10a42e600a3591144538fd61ea08dc568657ac9cd1614ab744a7dabfb436037"
   },
   "2027212049": {
     "gid": "2027212049",
