@@ -226,17 +226,5 @@
     "sequence": 1,
     "updated": "2026-11-21T19:25:07.483483+00:00",
     "fingerprint": "d6b406b7177f7a59a53b358693051be1534d88c622ee41f1799585db40498d3c"
-  },
-  "2027212005": {
-    "gid": "2027212005",
-    "home": "TalTech/ALEXELA",
-    "away": "BK Ventspils",
-    "start": "2026-11-18T16:30:00+00:00",
-    "arena": "Tallinn, TalTech Spordihoone",
-    "url": "https://sport.delfi.ee/artikkel/120625661/tana-delfi-tv-s-taltechalexela-voorustab-tabelinaabrit-ventspilsi#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-11-18T20:39:29.264581+00:00",
-    "fingerprint": "9cabb0a55afaa7bd2f904fa71819705716711e22451fddacaafd561efe65bb87"
   }
 }
