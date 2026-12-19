@@ -281,16 +281,20 @@ BEGIN:VEVENT
 SUMMARY:TalTech/ALEXELA – Bigbank/Kalev · Delfi TV
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
-DTSTAMP:20261214T142604Z
+DTSTAMP:20261219T122711Z
 UID:estlat-2027212008@estlat-delfi-calendar
-SEQUENCE:0
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
- ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
- 2008\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261214T142604Z
+SEQUENCE:1
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
+ tikkel/120632838/tana-delfi-tv-s-taltechalexela-ja-bigbankkalev-selgitavad
+ -valja-kes-on-hetkel-tallinna-esiklubi#dalblokk-ulekanded\nLiiga: https://
+ www.estlatbl.com/en/game-center?gid=2027212008\nLõppaeg on hinnanguline (
+ 2 tundi).
+LAST-MODIFIED:20261219T122711Z
 LOCATION:Tallinn\, TalTech Spordihoone
 STATUS:CONFIRMED
-URL:https://tv.delfi.ee/leht/ulekanded-kava/
+URL:https://sport.delfi.ee/artikkel/120632838/tana-delfi-tv-s-taltechalexe
+ la-ja-bigbankkalev-selgitavad-valja-kes-on-hetkel-tallinna-esiklubi#dalblo
+ kk-ulekanded
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:EstLat mäng algab 15 minuti pärast
@@ -301,16 +305,18 @@ BEGIN:VEVENT
 SUMMARY:Keila KK – VEF Rīga · Delfi TV
 DTSTART:20261219T160000Z
 DTEND:20261219T180000Z
-DTSTAMP:20261214T142604Z
+DTSTAMP:20261219T122711Z
 UID:estlat-2027212107@estlat-delfi-calendar
-SEQUENCE:0
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
- ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
- 2107\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261214T142604Z
+SEQUENCE:1
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
+ tikkel/120632840/tana-delfi-tv-s-veerandfinaalkohast-unistav-keila-kk-voor
+ ustab-lati-suurklubi#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/e
+ n/game-center?gid=2027212107\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261219T122711Z
 LOCATION:Keila Tervisekeskus
 STATUS:CONFIRMED
-URL:https://tv.delfi.ee/leht/ulekanded-kava/
+URL:https://sport.delfi.ee/artikkel/120632840/tana-delfi-tv-s-veerandfinaa
+ lkohast-unistav-keila-kk-voorustab-lati-suurklubi#dalblokk-ulekanded
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:EstLat mäng algab 15 minuti pärast
@@ -321,16 +327,20 @@ BEGIN:VEVENT
 SUMMARY:Tartu Ülikool Maks & Moorits – BK Liepaja · Delfi TV
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261214T142604Z
+DTSTAMP:20261219T122711Z
 UID:estlat-2027212022@estlat-delfi-calendar
-SEQUENCE:0
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
- ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
- 2022\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261214T142604Z
+SEQUENCE:1
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
+ tikkel/120632843/tana-delfi-tv-s-kas-tartu-ulikool-maks-amp-moorits-jatab-
+ liepaja-vastu-pikka-voiduseeriat#dalblokk-ulekanded\nLiiga: https://www.es
+ tlatbl.com/en/game-center?gid=2027212022\nLõppaeg on hinnanguline (2 tund
+ i).
+LAST-MODIFIED:20261219T122711Z
 LOCATION:Tartu\, TÜ sph (Kullami peaväljak)
 STATUS:CONFIRMED
-URL:https://tv.delfi.ee/leht/ulekanded-kava/
+URL:https://sport.delfi.ee/artikkel/120632843/tana-delfi-tv-s-kas-tartu-ul
+ ikool-maks-amp-moorits-jatab-liepaja-vastu-pikka-voiduseeriat#dalblokk-ule
+ kanded
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:EstLat mäng algab 15 minuti pärast
