@@ -351,16 +351,18 @@ BEGIN:VEVENT
 SUMMARY:Keila Basket – Viimsi · Delfi TV
 DTSTART:20261220T153000Z
 DTEND:20261220T173000Z
-DTSTAMP:20261214T142604Z
+DTSTAMP:20261220T214406Z
 UID:estlat-2027212036@estlat-delfi-calendar
-SEQUENCE:0
-DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
- ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
- 2036\nLõppaeg on hinnanguline (2 tundi).
-LAST-MODIFIED:20261214T142604Z
+SEQUENCE:1
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://sport.delfi.ee/ar
+ tikkel/120632943/tana-delfi-tv-s-esimest-voitu-jahtiv-keila-basket-votab-k
+ odus-mootu-viimsiga#dalblokk-ulekanded\nLiiga: https://www.estlatbl.com/en
+ /game-center?gid=2027212036\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261220T214406Z
 LOCATION:Keila Tervisekeskus
 STATUS:CONFIRMED
-URL:https://tv.delfi.ee/leht/ulekanded-kava/
+URL:https://sport.delfi.ee/artikkel/120632943/tana-delfi-tv-s-esimest-voit
+ u-jahtiv-keila-basket-votab-kodus-mootu-viimsiga#dalblokk-ulekanded
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:EstLat mäng algab 15 minuti pärast
