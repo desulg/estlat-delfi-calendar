@@ -1,40 +1,4 @@
 {
-  "2027212008": {
-    "gid": "2027212008",
-    "home": "TalTech/ALEXELA",
-    "away": "Bigbank/Kalev",
-    "start": "2026-12-19T15:00:00+00:00",
-    "arena": "Tallinn, TalTech Spordihoone",
-    "url": "https://sport.delfi.ee/artikkel/120632838/tana-delfi-tv-s-taltechalexela-ja-bigbankkalev-selgitavad-valja-kes-on-hetkel-tallinna-esiklubi#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-12-19T12:27:11.187527+00:00",
-    "fingerprint": "c14ad88cb96c89412a17374e001531d5748bd9564a680802babdcecf8f5f267b"
-  },
-  "2027212107": {
-    "gid": "2027212107",
-    "home": "Keila KK",
-    "away": "VEF Rīga",
-    "start": "2026-12-19T16:00:00+00:00",
-    "arena": "Keila Tervisekeskus",
-    "url": "https://sport.delfi.ee/artikkel/120632840/tana-delfi-tv-s-veerandfinaalkohast-unistav-keila-kk-voorustab-lati-suurklubi#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-12-19T12:27:11.187527+00:00",
-    "fingerprint": "85387ab497d223320089d58b5f97e22965dba03ee0125e63f66354f921e32990"
-  },
-  "2027212022": {
-    "gid": "2027212022",
-    "home": "Tartu Ülikool Maks & Moorits",
-    "away": "BK Liepaja",
-    "start": "2026-12-19T17:00:00+00:00",
-    "arena": "Tartu, TÜ sph (Kullami peaväljak)",
-    "url": "https://sport.delfi.ee/artikkel/120632843/tana-delfi-tv-s-kas-tartu-ulikool-maks-amp-moorits-jatab-liepaja-vastu-pikka-voiduseeriat#dalblokk-ulekanded",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-12-19T12:27:11.187527+00:00",
-    "fingerprint": "e56f6c69e540813ab901c8e0f0d690ba969559e6d6ed3989f4e3aca7db40456c"
-  },
   "2027212036": {
     "gid": "2027212036",
     "home": "Keila Basket",
@@ -70,6 +34,42 @@
     "sequence": 1,
     "updated": "2026-12-16T21:11:59.527022+00:00",
     "fingerprint": "a10a42e600a3591144538fd61ea08dc568657ac9cd1614ab744a7dabfb436037"
+  },
+  "2027212008": {
+    "gid": "2027212008",
+    "home": "TalTech/ALEXELA",
+    "away": "Bigbank/Kalev",
+    "start": "2026-12-19T15:00:00+00:00",
+    "arena": "Tallinn, TalTech Spordihoone",
+    "url": "https://sport.delfi.ee/artikkel/120632838/tana-delfi-tv-s-taltechalexela-ja-bigbankkalev-selgitavad-valja-kes-on-hetkel-tallinna-esiklubi#dalblokk-ulekanded",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "updated": "2026-12-19T12:27:11.187527+00:00",
+    "fingerprint": "c14ad88cb96c89412a17374e001531d5748bd9564a680802babdcecf8f5f267b"
+  },
+  "2027212107": {
+    "gid": "2027212107",
+    "home": "Keila KK",
+    "away": "VEF Rīga",
+    "start": "2026-12-19T16:00:00+00:00",
+    "arena": "Keila Tervisekeskus",
+    "url": "https://sport.delfi.ee/artikkel/120632840/tana-delfi-tv-s-veerandfinaalkohast-unistav-keila-kk-voorustab-lati-suurklubi#dalblokk-ulekanded",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "updated": "2026-12-19T12:27:11.187527+00:00",
+    "fingerprint": "85387ab497d223320089d58b5f97e22965dba03ee0125e63f66354f921e32990"
+  },
+  "2027212022": {
+    "gid": "2027212022",
+    "home": "Tartu Ülikool Maks & Moorits",
+    "away": "BK Liepaja",
+    "start": "2026-12-19T17:00:00+00:00",
+    "arena": "Tartu, TÜ sph (Kullami peaväljak)",
+    "url": "https://sport.delfi.ee/artikkel/120632843/tana-delfi-tv-s-kas-tartu-ulikool-maks-amp-moorits-jatab-liepaja-vastu-pikka-voiduseeriat#dalblokk-ulekanded",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "updated": "2026-12-19T12:27:11.187527+00:00",
+    "fingerprint": "e56f6c69e540813ab901c8e0f0d690ba969559e6d6ed3989f4e3aca7db40456c"
   },
   "2027212049": {
     "gid": "2027212049",
