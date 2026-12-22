@@ -344,6 +344,66 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Keila Basket – Valmiera Glass VIA · Delfi TV
+DTSTART:20261227T153000Z
+DTEND:20261227T173000Z
+DTSTAMP:20261222T141726Z
+UID:estlat-2027212037@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2037\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261222T141726Z
+LOCATION:Keila Tervisekeskus
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TalTech/ALEXELA – Keila KK · Delfi TV
+DTSTART:20261230T163000Z
+DTEND:20261230T183000Z
+DTSTAMP:20261222T141726Z
+UID:estlat-2027212009@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2009\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261222T141726Z
+LOCATION:Tallinn\, TalTech Spordihoone
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BC Pärnu – Viimsi · Delfi TV
+DTSTART:20261230T170000Z
+DTEND:20261230T190000Z
+DTSTAMP:20261222T141726Z
+UID:estlat-2027212052@estlat-delfi-calendar
+SEQUENCE:0
+DESCRIPTION:EstLat League. Ülekanne: Delfi TV.\nhttps://tv.delfi.ee/leht/
+ ulekanded-kava/\nLiiga: https://www.estlatbl.com/en/game-center?gid=202721
+ 2052\nLõppaeg on hinnanguline (2 tundi).
+LAST-MODIFIED:20261222T141726Z
+LOCATION:Pärnu Spordihall
+STATUS:CONFIRMED
+URL:https://tv.delfi.ee/leht/ulekanded-kava/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EstLat mäng algab 15 minuti pärast
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bigbank/Kalev – VEF Rīga · Delfi TV
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
