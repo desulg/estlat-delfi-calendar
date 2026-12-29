@@ -35,6 +35,42 @@
     "updated": "2026-12-16T21:11:59.527022+00:00",
     "fingerprint": "a10a42e600a3591144538fd61ea08dc568657ac9cd1614ab744a7dabfb436037"
   },
+  "2027212121": {
+    "gid": "2027212121",
+    "home": "Bigbank/Kalev",
+    "away": "Tartu Ülikool Maks & Moorits",
+    "start": "2027-01-09T15:00:00+00:00",
+    "arena": "Nord Spordihoone",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-12-29T20:06:46.982265+00:00",
+    "fingerprint": "14867ca0959442c823b42dc9070a5a6aa364ba34b681bc433a5209dda8f5be1d"
+  },
+  "2027212108": {
+    "gid": "2027212108",
+    "home": "Keila KK",
+    "away": "BC Pärnu",
+    "start": "2027-01-09T16:00:00+00:00",
+    "arena": "Keila Tervisekeskus",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-12-29T20:06:46.982265+00:00",
+    "fingerprint": "1267845f2272000988560cb893f5e63404b92ac469134cd9a56e48a655239fde"
+  },
+  "2027212065": {
+    "gid": "2027212065",
+    "home": "Viimsi",
+    "away": "Rigas Ekselences Juniori",
+    "start": "2027-01-10T15:00:00+00:00",
+    "arena": "Forus Spordikeskus Viimsi",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-12-29T20:06:46.982265+00:00",
+    "fingerprint": "b6a48e78ff6b82c2dd62a6383c27004ceec8b5fc794439631e085bf886e30dff"
+  },
   "2027212051": {
     "gid": "2027212051",
     "home": "BC Pärnu",
