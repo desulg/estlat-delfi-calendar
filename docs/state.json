@@ -1,39 +1,15 @@
 {
-  "2027212009": {
-    "gid": "2027212009",
-    "home": "TalTech/ALEXELA",
+  "2027212038": {
+    "gid": "2027212038",
+    "home": "Keila Basket",
     "away": "Keila KK",
-    "start": "2026-12-30T16:30:00+00:00",
-    "arena": "Tallinn, TalTech Spordihoone",
+    "start": "2027-01-06T17:30:00+00:00",
+    "arena": "Keila Tervisekeskus",
     "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
     "status": "CONFIRMED",
     "sequence": 0,
-    "updated": "2026-12-22T14:17:26.656686+00:00",
-    "fingerprint": "7fd6ee202ff7e14f8dccbf5370cedf99a6d1752daeb14725ef382de988f76185"
-  },
-  "2027212052": {
-    "gid": "2027212052",
-    "home": "BC Pärnu",
-    "away": "Viimsi",
-    "start": "2026-12-30T17:00:00+00:00",
-    "arena": "Pärnu Spordihall",
-    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "updated": "2026-12-22T14:17:26.656686+00:00",
-    "fingerprint": "920d23b8a2ecadaf85358d86b17eceeaf27ada4757e43ca4de7bf9eac89b8e91"
-  },
-  "2027212120": {
-    "gid": "2027212120",
-    "home": "Bigbank/Kalev",
-    "away": "VEF Rīga",
-    "start": "2026-12-30T17:00:00+00:00",
-    "arena": "Tallinn, Unibet Arena",
-    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "updated": "2026-12-16T21:11:59.527022+00:00",
-    "fingerprint": "a10a42e600a3591144538fd61ea08dc568657ac9cd1614ab744a7dabfb436037"
+    "updated": "2026-12-30T23:30:36.176286+00:00",
+    "fingerprint": "013908e572a821464cb6bff46c3638eb6de47a847c73b81db9b21724549c1e51"
   },
   "2027212121": {
     "gid": "2027212121",
@@ -70,6 +46,42 @@
     "sequence": 0,
     "updated": "2026-12-29T20:06:46.982265+00:00",
     "fingerprint": "b6a48e78ff6b82c2dd62a6383c27004ceec8b5fc794439631e085bf886e30dff"
+  },
+  "2027212009": {
+    "gid": "2027212009",
+    "home": "TalTech/ALEXELA",
+    "away": "Keila KK",
+    "start": "2026-12-30T16:30:00+00:00",
+    "arena": "Tallinn, TalTech Spordihoone",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-12-22T14:17:26.656686+00:00",
+    "fingerprint": "7fd6ee202ff7e14f8dccbf5370cedf99a6d1752daeb14725ef382de988f76185"
+  },
+  "2027212052": {
+    "gid": "2027212052",
+    "home": "BC Pärnu",
+    "away": "Viimsi",
+    "start": "2026-12-30T17:00:00+00:00",
+    "arena": "Pärnu Spordihall",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "updated": "2026-12-22T14:17:26.656686+00:00",
+    "fingerprint": "920d23b8a2ecadaf85358d86b17eceeaf27ada4757e43ca4de7bf9eac89b8e91"
+  },
+  "2027212120": {
+    "gid": "2027212120",
+    "home": "Bigbank/Kalev",
+    "away": "VEF Rīga",
+    "start": "2026-12-30T17:00:00+00:00",
+    "arena": "Tallinn, Unibet Arena",
+    "url": "https://tv.delfi.ee/leht/ulekanded-kava/",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "updated": "2026-12-16T21:11:59.527022+00:00",
+    "fingerprint": "a10a42e600a3591144538fd61ea08dc568657ac9cd1614ab744a7dabfb436037"
   },
   "2027212051": {
     "gid": "2027212051",
